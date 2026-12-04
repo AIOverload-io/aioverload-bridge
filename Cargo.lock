@@ -40,13 +40,14 @@ dependencies = [
 [[package]]
 name = "aioverload-events"
 version = "0.1.0"
-source = "git+https://github.com/AIOverload-io/aioverload-events.git#b567a866756355bca614629f53e368ce0b8fe1c9"
+source = "git+https://github.com/AIOverload-io/aioverload-events.git#40ed735d2510a0ffca3b64b99bd6c42b13f09684"
 dependencies = [
  "aioverload-shared",
  "async-nats",
  "chrono",
  "futures",
  "futures-timer",
+ "nkeys",
  "schemars 1.2.3",
  "serde",
  "serde_json",
@@ -57,7 +58,7 @@ dependencies = [
 [[package]]
 name = "aioverload-iam"
 version = "0.1.0"
-source = "git+https://github.com/AIOverload-io/aioverload-iam.git#d4c1bafac449c58656cf0b17ae1d7b068af89295"
+source = "git+https://github.com/AIOverload-io/aioverload-iam.git#a556da7ee48e7c7bd7367f3aa62d704ce7d187b4"
 dependencies = [
  "aioverload-events",
  "aioverload-shared",
@@ -66,6 +67,7 @@ dependencies = [
  "base64 0.22.1",
  "cedar-policy",
  "chrono",
+ "futures-timer",
  "nkeys",
  "pasetors",
  "rand 0.9.5",
@@ -77,7 +79,7 @@ dependencies = [
 [[package]]
 name = "aioverload-iam-server"
 version = "0.1.0"
-source = "git+https://github.com/AIOverload-io/aioverload-iam.git#d4c1bafac449c58656cf0b17ae1d7b068af89295"
+source = "git+https://github.com/AIOverload-io/aioverload-iam.git#a556da7ee48e7c7bd7367f3aa62d704ce7d187b4"
 dependencies = [
  "aioverload-events",
  "aioverload-iam",
